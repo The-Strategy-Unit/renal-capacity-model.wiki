@@ -2,13 +2,13 @@ Welcome to the renal-capacity-model wiki! Here we walk through a high level view
 
 This model was commissioned by the Midlands Kidney Network, and has been rolled out across the Midlands, London and East of England regions to date.
 
-**The Kidney-SCOPE Model**
+## The Kidney-SCOPE Model
 
 The Kidney-SCOPE model is a sequential hybrid SD-DES model made up of two components, for model structure see the figure below. The first of these, a System Dynamics (SD) model, mimics the process of patient diagnosis and disease progression for Chronic Kidney Disease (CKD). With this model we take a high level aggregate national or regional population view of CKD. We chose SD as it is an appropriate modelling methodology for representing complex dynamic systems, is effective for policy design and fits naturally with the continuous nature of disease progression. The second component replicates patient pathways of end stage CKD patients in the KRT system. This is a more granular patient level model of individual patients in KRT for the purpose of understanding capacity; we therefore chose to model the pathway using DES. The models consider the adult CKD and KRT population, excluding all paediatric kidney care. Also excluded are patients in KRT system that are suffering from Acute Kidney Injury (AKI) as kidney function is assumed to return for these patients. The models are connected by the incidence of patients into KRT which is provided as an annual incidence profile as an output from the SD model. Although not all patients with CKD go on to develop kidney failure, those that do require essential treatment to replace the function of their kidneys - KRT. The treatment options for those with kidney failure are dialysis, transplant or conservative management. 
 
 <img width="1870" height="300" alt="HybridModel" src="https://github.com/user-attachments/assets/6a0fd551-3cc2-4297-9ad0-9827f2deafc0" />
 
-**The DES component of Kidney-SCOPE**
+## The DES component of Kidney-SCOPE
 
 The Kidney-SCOPE KRT capacity model represents the movement of individual patients through KRT from their entry point, where kidney failure occurs, through to death, where they leave the model. Due to the more granular level of modelling achievable with DES we are able to represent national, regional and local (kidney centres) levels with this model. Currently the model illustrates the provider perspective, but we would like to expand this to the commissioner perspective in future by covering both Integrated Care Board (ICB) and Integrated Care System (ICS) geographies.
 
