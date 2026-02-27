@@ -1,0 +1,5 @@
+The way that the model manages reproducibility is via the random seed. This is set in the code to 0, although it can be changed manually by editing [this specific line](https://github.com/The-Strategy-Unit/renal-capacity-model/blob/7a81daa426548b623b1863c019b911c72cc91d91/renal_capacity_model/config.py#L52). There is an [open issue](https://github.com/The-Strategy-Unit/renal-capacity-model/issues/179) to add the functionality to set the random seed in the Excel input file.
+
+Model runs using the same random seed, using the same parameters, will produce exactly the same results.
+
+You can test this using the sample Excel file provided in the repo, following [the instructions in the README](https://github.com/The-Strategy-Unit/renal-capacity-model?tab=readme-ov-file#example-model-run-with-fictional-region).
