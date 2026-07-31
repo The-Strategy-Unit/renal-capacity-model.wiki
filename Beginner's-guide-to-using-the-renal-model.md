@@ -186,13 +186,7 @@ uv run -m renal_capacity_model.main --input_filepath 'data/Renal_Modelling_Input
 
 ## "Has the installation started?"
 
-Sometimes it can look like nothing is happening.
-
-If the Terminal is printing text or downloading packages, the installation is still running.
-
-Some installations take over 10 minutes.
-
-Please be patient before assuming something has gone wrong.
+Sometimes it can look like nothing is happening.  If the Terminal is printing text or downloading packages, the installation is still running. Some installations take over 10 minutes. Please be patient before assuming something has gone wrong.
 
 ---
 
@@ -220,13 +214,7 @@ If you cannot see a file called `pyproject.toml`, you need to change into the pr
 
 ## Git says it isn't recognised
 
-If you see
-
-```text
-'git' is not recognised...
-```
-
-then Git is either not installed or Windows needs restarting after installation.
+If you see `'git' is not recognised...` then Git is either not installed or Windows needs restarting after installation.
 
 Either:
 
@@ -237,7 +225,7 @@ Either:
 
 ## I can't find the Terminal
 
-Don't worry—this is one of the most common issues for first-time users. Search your computer for:
+Search your computer for:
 
 * **Windows Terminal** or **Command Prompt** (Windows)
 * **Terminal** (Mac)
@@ -246,9 +234,20 @@ Don't worry—this is one of the most common issues for first-time users. Search
 
 ## I'm still stuck
 
+If something isn't working, check these first:
+
+- Is your terminal open and did you find it using the steps in "Finding your terminal"?
+- Have you `cd`-ed into the `renal-capacity-model` folder (not just your Desktop)?
+- Does typing `ls` (Mac) or `dir` (Windows) show a `pyproject.toml` file? If not, you're in the wrong folder.
+- If using `uv`, have you waited long enough on the first run? (Up to 15 minutes with little visible output is normal.)
+- Is your `renal-capacity-model` folder on your Desktop (not in a OneDrive/SharePoint-synced folder)?
+
 If you ask for help, it is very useful to include:
 
 * whether you are using Windows or Mac
 * the command you typed
 * the complete error message (a screenshot is fine)
 * a screenshot of your Terminal window
+
+## Troubleshooting checklist
+
