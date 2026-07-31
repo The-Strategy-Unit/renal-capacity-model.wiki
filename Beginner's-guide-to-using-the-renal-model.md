@@ -6,15 +6,13 @@ This guide is written for people with little or no programming experience. If yo
 
 ## Essential
 
-You will need **Python**.
+You will need **Python**. There are many different ways of installing Python, and it would be impossible to provide instructions for every option.
 
-There are many different ways of installing Python, and it would be impossible to provide instructions for every option.
-
-We recommend installing **uv** because it automatically manages Python for you and generally makes installation much simpler.
+We recommend installing **uv** because it automatically manages Python for you and generally makes installation much simpler. If you install **uv**, **you do not need to install Python separately**.
 
 * Install **uv**: https://docs.astral.sh/uv
 
-If you install **uv**, **you do not need to install Python separately**.
+
 
 ---
 
@@ -26,9 +24,7 @@ These programs are helpful but optional.
 
 https://git-scm.com/install
 
-Git makes it easy to download the model and keep it up to date when new versions are released.
-
-If you do not install Git, you can still download the model as a ZIP file (described below).
+Git makes it easy to download the model and keep it up to date when new versions are released. If you do not install Git, you can still download the model as a ZIP file (described below).
 
 ---
 
