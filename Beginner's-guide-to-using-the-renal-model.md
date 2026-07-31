@@ -244,6 +244,3 @@ If you ask for help, it is very useful to include:
 * the command you typed
 * the complete error message (a screenshot is fine)
 * a screenshot of your Terminal window
-
-## Troubleshooting checklist
-
